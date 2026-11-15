@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  color: #1f2937;
+  background-color: #eef2f7;
+  font-family: Arial, sans-serif;
+}
+
+.report {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.summary-card {
+  margin: 8px 0;
+  padding: 12px;
+  border: 1px solid #b8c9df;
+  background-color: #f7fbff;
+}
+
+.result-item {
+  margin: 6px 0;
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+}
